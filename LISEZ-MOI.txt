@@ -1,0 +1,2 @@
+Depot GitHub pour fabriquer l'application Android Docteur Beton.
+Onglet Actions > Construire l'APK > dernier resultat > Artifacts > Docteur-Beton-APK
