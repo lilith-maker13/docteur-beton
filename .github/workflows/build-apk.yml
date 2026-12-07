@@ -26,7 +26,7 @@ jobs:
         run: npx cap add android
 
       - name: Icones
-        run: mkdir -p assets && cp icon-only.png assets/ && npx @capacitor/assets generate --android
+        run: mkdir -p assets && cp icon-only.png icon-foreground.png icon-background.png assets/ && npx @capacitor/assets generate --android
 
       - name: Preparer le dossier www
         run: |
