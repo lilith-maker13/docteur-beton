@@ -28,6 +28,10 @@ jobs:
       - name: Icones
         run: npx @capacitor/assets generate --android
 
+      - name: Preparer le dossier www
+        run: |
+          mkdir -p www
+          cp index.html sw.js manifest.webmanifest icon-*.png maskable-512.png www/
       - name: Synchroniser le site
         run: npx cap sync android
 
